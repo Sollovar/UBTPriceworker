@@ -1,5 +1,5 @@
 {
-  "name": "nexus-price-worker",
+  "name": "UNBOUND-price-worker",
   "version": "1.0.0",
   "description": "Syncs live price + 24h change for all indexed pairs from GeckoTerminal. Caches in Redis, persists to Supabase.",
   "type": "module",
@@ -8,8 +8,8 @@
     "dev": "node --watch index.js"
   },
   "dependencies": {
-    "@supabase/supabase-js": "^2.101.1",
     "dotenv": "^17.4.0",
-    "node-cron": "^4.0.0"
+    "node-cron": "^4.0.0",
+    "pg": "^8.21.0"
   }
 }

@@ -1,0 +1,19 @@
+# fly.toml app configuration for UNBOUND price worker
+app = "ubtpriceworker"
+primary_region = "sin"
+
+[env]
+  PORT = "3002"
+  NODE_ENV = "production"
+
+[[services]]
+  internal_port = 3002
+  protocol = "tcp"
+
+  [[services.ports]]
+    handlers = ["http"]
+    port = 80
+
+  [[services.ports]]
+    handlers = ["tls", "http"]
+    port = 443
