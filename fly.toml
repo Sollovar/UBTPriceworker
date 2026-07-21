@@ -6,14 +6,6 @@ primary_region = "sin"
   PORT = "3002"
   NODE_ENV = "production"
 
-[[services]]
-  internal_port = 3002
-  protocol = "tcp"
+# Note: Price worker is a background worker, not an HTTP service
+# No [[services]] configuration needed
 
-  [[services.ports]]
-    handlers = ["http"]
-    port = 80
-
-  [[services.ports]]
-    handlers = ["tls", "http"]
-    port = 443
